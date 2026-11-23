@@ -19,7 +19,7 @@
 		'hero.text': 'Pendant 8 ans, j’ai utilisé les données pour décider sur le terrain. Aujourd’hui, je construis toute la chaîne, des pipelines aux tableaux de bord.',
 		'hero.location': 'Angers / Nantes · télétravail possible',
 		'hero.cta': 'Me contacter',
-		'hero.alt': 'Quatre tableaux de bord de projets\u00a0: ventes retail, tarification de location de voitures, consommation électrique en France et détection de spam SMS',
+		'hero.alt': 'Quatre tableaux de bord de projets\u00a0: performance des magasins, délais de location, sentiment de la presse et consommation électrique',
 
 		'portfolio.intro': 'Quatre projets, chacun mené du nettoyage des données jusqu’à une application en ligne que vous pouvez tester.',
 		'link.demo': 'Démo',
@@ -36,6 +36,15 @@
 		'p4.title': 'Détection de spam SMS',
 		'p4.desc': 'Peut-on filtrer les spams sans bloquer de vrais SMS&nbsp;? Évalué sans fuite de données, un réseau de neurones mots + caractères atteint un F1 de 0,96 avec 1&nbsp;seul SMS légitime bloqué sur 1&nbsp;032, au niveau d’une référence TF-IDF.',
 		'p4.alt': 'Détection de spam SMS',
+
+		'p5.title': 'Sentiment de la presse économique (NYT)',
+		'p5.alt': 'Sentiment de la presse économique (NYT)',
+		'p5.desc': 'Comment évolue le ton de l’actualité économique du New York Times&nbsp;? Un pipeline Airflow (PostgreSQL, stockage S3, MLflow) note chaque article avec DistilBERT et prévoit un indice de sentiment quotidien à 30&nbsp;jours, mis à jour chaque semaine par GitHub Actions. Les articles négatifs sont 4&nbsp;fois plus nombreux que les positifs.',
+		'p4.short': 'Réseau de neurones qui filtre les spams SMS&nbsp;: F1 de 0,96 évalué sans fuite de données, au niveau d’une référence TF-IDF.',
+		'p6.title': 'Next Chapter (recommandation de livres)',
+		'p6.short': 'Projet d’équipe repris en solo&nbsp;: recommandeur de livres Streamlit qui combine KNN sur le contenu et goûts communs des lecteurs, sur 42&nbsp;331 notes de 3&nbsp;217 livres.',
+		'ml.title': 'Autres projets · Machine learning',
+		'ml.intro': 'En dehors des postes que je vise, ces projets entretiennent mes compétences en machine learning.',
 
 		'about.title': 'À propos',
 		'about.p1': 'Après 8 ans en retail à suivre les ventes et les KPI, j’ai choisi la data.',

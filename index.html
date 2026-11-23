@@ -17,12 +17,12 @@
 		<meta property="og:url" content="https://cnoret.github.io/" />
 		<meta property="og:title" content="Christophe Noret | Data Analyst · Analytics Engineer" />
 		<meta property="og:description" content="Les bons chiffres, au bon moment, pour les bonnes personnes. Data Analyst &amp; Analytics Engineer à Angers / Nantes : 4 projets avec démos en ligne." />
-		<meta property="og:image" content="https://cnoret.github.io/images/og-card.jpg?v=9" />
+		<meta property="og:image" content="https://cnoret.github.io/images/og-card.jpg?v=10" />
 		<meta property="og:image:width" content="1200" />
 		<meta property="og:image:height" content="630" />
 		<meta property="og:image:alt" content="Christophe Noret, Data Analyst et Analytics Engineer : « Les bons chiffres, au bon moment, pour les bonnes personnes. »" />
 		<meta name="twitter:card" content="summary_large_image" />
-		<meta name="twitter:image" content="https://cnoret.github.io/images/og-card.jpg?v=9" />
+		<meta name="twitter:image" content="https://cnoret.github.io/images/og-card.jpg?v=10" />
 		<link rel="canonical" href="https://cnoret.github.io/" />
 		<script type="application/ld+json">
 		{
@@ -64,7 +64,7 @@
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,300italic,400,600&amp;display=swap" />
 		<link rel="stylesheet" href="assets/css/fontawesome-subset.min.css?v=1" />
-		<link rel="stylesheet" href="assets/css/main.css?v=12" />
+		<link rel="stylesheet" href="assets/css/main.css?v=13" />
 	</head>
 	<body class="is-preload">
 
@@ -127,7 +127,7 @@
 								</div>
 								<div class="col-12-mobile hero-visual-col">
 									<div class="hero-visual">
-										<img class="hero-quad" data-i18n-alt="hero.alt" src="images/hero-dashboards.webp?v=8" srcset="images/hero-dashboards-800.webp?v=5 800w, images/hero-dashboards-1200.webp?v=5 1200w, images/hero-dashboards.webp?v=8 1600w" sizes="(max-width: 960px) 92vw, (max-width: 1200px) calc(100vw - 310px), 33vw" fetchpriority="high" alt="Four project dashboards: retail sales, car rental pricing, French energy consumption and SMS spam detection" width="1600" height="900" />
+										<img class="hero-quad" data-i18n-alt="hero.alt" src="images/hero-dashboards.webp?v=9" srcset="images/hero-dashboards-800.webp?v=6 800w, images/hero-dashboards-1200.webp?v=6 1200w, images/hero-dashboards.webp?v=9 1600w" sizes="(max-width: 960px) 92vw, (max-width: 1200px) calc(100vw - 310px), 33vw" fetchpriority="high" alt="Four project dashboards: store performance, rental delays, news sentiment and French energy demand" width="1600" height="900" />
 									</div>
 								</div>
 							</div>
@@ -188,6 +188,27 @@
 								</div>
 								<div class="col-6 col-12-mobile">
 									<article class="item">
+										<a href="https://nyt-business-sentiment.streamlit.app/" class="image fit" target="_blank" rel="noopener noreferrer"><img data-i18n-alt="p5.alt" src="images/projects/nyt-sentiment.webp?v=1" srcset="images/projects/nyt-sentiment-600.webp?v=1 600w, images/projects/nyt-sentiment-800.webp?v=1 800w, images/projects/nyt-sentiment.webp?v=1 1200w" sizes="(max-width: 960px) 92vw, (max-width: 1200px) calc(100vw - 330px), 36vw" width="1200" height="675" loading="lazy" decoding="async" alt="NYT Business Sentiment" /></a>
+										<header>
+											<h3 data-i18n="p5.title">NYT Business Sentiment</h3>
+										</header>
+										<p class="item-desc" data-i18n="p5.desc">How does the tone of New York Times business news evolve? An Airflow pipeline (PostgreSQL, S3 storage, MLflow) scores every article with DistilBERT and forecasts a daily sentiment index 30 days ahead, refreshed weekly by GitHub Actions. Negative articles outnumber positive ones 4 to 1.</p>
+										<p class="item-tags">
+											<span>Python</span>
+											<span>Airflow</span>
+											<span>PostgreSQL</span>
+											<span>MLflow</span>
+											<span>Docker</span>
+											<span>Streamlit</span>
+										</p>
+										<p class="item-links">
+											<a href="https://github.com/cnoret/nyt-business-sentiment" target="_blank" rel="noopener">GitHub</a>
+											<a href="https://nyt-business-sentiment.streamlit.app/" target="_blank" rel="noopener noreferrer" data-i18n="link.demo">Demo</a>
+										</p>
+									</article>
+								</div>
+								<div class="col-6 col-12-mobile">
+									<article class="item">
 										<a href="https://hexa-watt.streamlit.app/" class="image fit" target="_blank" rel="noopener noreferrer"><img data-i18n-alt="p3.alt" src="images/projects/hexa-watts.webp?v=3" srcset="images/projects/hexa-watts-600.webp?v=2 600w, images/projects/hexa-watts-800.webp?v=2 800w, images/projects/hexa-watts.webp?v=3 1200w" sizes="(max-width: 960px) 92vw, (max-width: 1200px) calc(100vw - 330px), 36vw" width="1200" height="675" loading="lazy" decoding="async" alt="French Energy Analysis (Hexa Watts)" /></a>
 										<header>
 											<h3 data-i18n="p3.title">French Energy Analysis (Hexa Watts)</h3>
@@ -206,24 +227,44 @@
 										</p>
 									</article>
 								</div>
+							</div>
+
+							<header class="subsection">
+								<h3 data-i18n="ml.title">Other projects · Machine learning</h3>
+								<p data-i18n="ml.intro">Outside the roles I am aiming for, these projects keep my machine learning skills in practice.</p>
+							</header>
+
+							<div class="row ml-projects">
 								<div class="col-6 col-12-mobile">
-									<article class="item">
-										<a href="https://sms-spam-detector-cnoret.streamlit.app/" class="image fit" target="_blank" rel="noopener noreferrer"><img data-i18n-alt="p4.alt" src="images/projects/sms-spam.webp?v=3" srcset="images/projects/sms-spam-600.webp?v=3 600w, images/projects/sms-spam-800.webp?v=3 800w, images/projects/sms-spam.webp?v=3 1200w" sizes="(max-width: 960px) 92vw, (max-width: 1200px) calc(100vw - 330px), 36vw" width="1200" height="675" loading="lazy" decoding="async" alt="SMS Spam Detection" /></a>
+									<article class="item item-compact">
 										<header>
 											<h3 data-i18n="p4.title">SMS Spam Detection</h3>
 										</header>
-										<p class="item-desc" data-i18n="p4.desc">Can a spam filter catch spam without blocking real messages? Under a leak-free evaluation, a word + character neural network reaches F1 0.96 with 1 legitimate SMS flagged out of 1,032, on par with a TF-IDF baseline.</p>
+										<p class="item-desc" data-i18n="p4.short">Neural network filtering spam SMS: F1 0.96 under a leak-free evaluation, on par with a TF-IDF baseline.</p>
 										<p class="item-tags">
-											<span>Python</span>
 											<span>TensorFlow</span>
 											<span>Keras</span>
 											<span>scikit-learn</span>
-											<span>Streamlit</span>
-											<span>Docker</span>
 										</p>
 										<p class="item-links">
 											<a href="https://github.com/cnoret/sms-spam-detector" target="_blank" rel="noopener">GitHub</a>
 											<a href="https://sms-spam-detector-cnoret.streamlit.app/" target="_blank" rel="noopener noreferrer" data-i18n="link.demo">Demo</a>
+										</p>
+									</article>
+								</div>
+								<div class="col-6 col-12-mobile">
+									<article class="item item-compact">
+										<header>
+											<h3 data-i18n="p6.title">Next Chapter (book recommender)</h3>
+										</header>
+										<p class="item-desc" data-i18n="p6.short">Team project, later reworked solo: a Streamlit book recommender combining content-based KNN and readers’ shared tastes, on 42,331 ratings of 3,217 books.</p>
+										<p class="item-tags">
+											<span>scikit-learn</span>
+											<span>Streamlit</span>
+										</p>
+										<p class="item-links">
+											<a href="https://github.com/cnoret/next-chapter" target="_blank" rel="noopener">GitHub</a>
+											<a href="https://next-chapter.streamlit.app/" target="_blank" rel="noopener noreferrer" data-i18n="link.demo">Demo</a>
 										</p>
 									</article>
 								</div>
@@ -318,7 +359,7 @@
 			</div>
 
 		<!-- Scripts -->
-			<script src="assets/js/site.js?v=21"></script>
+			<script src="assets/js/site.js?v=22"></script>
 			<script src="assets/js/jquery.min.js"></script>
 			<script src="assets/js/jquery.scrolly.min.js"></script>
 			<script src="assets/js/jquery.scrollex.min.js"></script>

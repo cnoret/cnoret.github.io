@@ -3679,3 +3679,42 @@ input, select, textarea {
 			}
 
 		}
+
+/* Portfolio: secondary "machine learning" section with compact cards */
+
+	#portfolio .subsection {
+		margin: 2.5em 0 1.25em 0;
+	}
+
+		#portfolio .subsection h3 {
+			color: #0B1F2A;
+			font-size: 1.15em;
+			font-weight: 600;
+			margin: 0 0 0.35em 0;
+		}
+
+		#portfolio .subsection p {
+			color: #4a5357;
+			font-size: 0.85em;
+			margin: 0;
+		}
+
+	html[data-theme="dark"] #portfolio .subsection h3 {
+		color: #e3eaed;
+	}
+
+	html[data-theme="dark"] #portfolio .subsection p {
+		color: #a9b4b8;
+	}
+
+	#portfolio .item.item-compact header {
+		padding-top: 1.1em;
+	}
+
+	#portfolio .item.item-compact header h3 {
+		font-size: 0.95em;
+	}
+
+	#portfolio .item.item-compact .item-desc {
+		font-size: 0.8em;
+	}
