@@ -22,6 +22,7 @@
 		'hero.alt': 'Quatre tableaux de bord de projets\u00a0: performance des magasins, délais de location, détection de fraude et sentiment de la presse',
 
 		'portfolio.intro': 'Quatre projets, chacun mené du nettoyage des données jusqu’à une application en ligne que vous pouvez tester.',
+		'portfolio.demoNote': 'Les démos tournent sur un hébergement gratuit\u00a0: l’une d’elles peut mettre jusqu’à une minute à se réveiller.',
 		'link.demo': 'Démo',
 
 		'p1.title': 'Revue de performance de 45 magasins (Walmart)',

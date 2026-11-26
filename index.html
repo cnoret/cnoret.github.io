@@ -64,7 +64,7 @@
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,300italic,400,600&amp;display=swap" />
 		<link rel="stylesheet" href="assets/css/fontawesome-subset.min.css?v=1" />
-		<link rel="stylesheet" href="assets/css/main.css?v=13" />
+		<link rel="stylesheet" href="assets/css/main.css?v=14" />
 	</head>
 	<body class="is-preload">
 
@@ -143,6 +143,7 @@
 							</header>
 
 							<p data-i18n="portfolio.intro">Four projects, each taken from data cleaning to a live app you can try.</p>
+							<p class="demo-note" data-i18n="portfolio.demoNote">Demos run on free hosting: one may take up to a minute to wake up.</p>
 
 							<div class="row">
 								<div class="col-6 col-12-mobile">
@@ -299,11 +300,31 @@
 								<h2 data-i18n="about.title">About Me</h2>
 							</header>
 
+							<div class="about-facts">
+								<div class="fact-card">
+									<span class="fact-value">8</span>
+									<span class="fact-label" data-i18n="fact.retail">years of retail business experience</span>
+								</div>
+								<div class="fact-card">
+									<span class="fact-value">15+</span>
+									<span class="fact-label" data-i18n="fact.cohorts">Jedha cohorts supported</span>
+								</div>
+								<div class="fact-card">
+									<span class="fact-value fact-value-text" data-i18n="fact.stack">Main stack</span>
+									<span class="fact-label">SQL · Python · Power BI · pandas · <span class="nowrap">scikit-learn</span> · Airflow · Docker · FastAPI · Streamlit</span>
+								</div>
+							</div>
+
 							<div class="row about-layout">
-								<div class="col-7 col-12-mobile about-copy">
+								<div class="col-6 col-12-narrower about-copy">
 									<p data-i18n="about.p1">After 8 years in retail, tracking sales and commercial KPIs, I moved into data.</p>
 									<p data-i18n="about.p2">Today I'm a freelance Data Teaching Assistant at Jedha AI School, helping students with SQL, Python and machine learning.</p>
 									<p data-i18n="about.p3">I enjoy building complete pipelines and turning them into tools people actually use.</p>
+									<footer>
+										<a href="https://github.com/cnoret" class="button" target="_blank" rel="noopener noreferrer" data-i18n="about.github">View my GitHub</a>
+									</footer>
+								</div>
+								<div class="col-6 col-12-narrower about-copy about-side">
 									<div class="about-certs">
 										<h3 data-i18n="certs.title">Education</h3>
 										<div class="cert-group">
@@ -321,23 +342,6 @@
 												<li>Google AI Essentials (2024)</li>
 											</ul>
 										</div>
-									</div>
-									<footer>
-										<a href="https://github.com/cnoret" class="button" target="_blank" rel="noopener noreferrer" data-i18n="about.github">View my GitHub</a>
-									</footer>
-								</div>
-								<div class="col-5 col-12-mobile about-facts">
-									<div class="fact-card">
-										<span class="fact-value">8</span>
-										<span class="fact-label" data-i18n="fact.retail">years of retail business experience</span>
-									</div>
-									<div class="fact-card">
-										<span class="fact-value">15+</span>
-										<span class="fact-label" data-i18n="fact.cohorts">Jedha cohorts supported</span>
-									</div>
-									<div class="fact-card">
-										<span class="fact-value fact-value-text" data-i18n="fact.stack">Main stack</span>
-										<span class="fact-label">SQL · Python · Power BI · pandas · <span class="nowrap">scikit-learn</span> · Airflow · Docker · FastAPI · Streamlit</span>
 									</div>
 								</div>
 							</div>
@@ -377,7 +381,7 @@
 			</div>
 
 		<!-- Scripts -->
-			<script src="assets/js/site.js?v=24"></script>
+			<script src="assets/js/site.js?v=25"></script>
 			<script src="assets/js/jquery.min.js"></script>
 			<script src="assets/js/jquery.scrolly.min.js"></script>
 			<script src="assets/js/jquery.scrollex.min.js"></script>
