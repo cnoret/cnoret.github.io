@@ -3807,3 +3807,52 @@ input, select, textarea {
 	html[data-theme="dark"] #portfolio .demo-note {
 		color: #a9b4b8;
 	}
+
+/* Dark theme: no shadow band under card titles */
+
+	html[data-theme="dark"] .item header {
+		box-shadow: none;
+	}
+
+/* Compact cards on three columns: titles, texts, tags and buttons line up across cards */
+
+	@media screen and (min-width: 1321px) {
+
+		#portfolio .row.ml-projects {
+			display: grid;
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+			grid-template-rows: repeat(3, auto);
+			column-gap: 40px;
+			margin-left: 0;
+			margin-top: 0;
+		}
+
+			#portfolio .row.ml-projects > * {
+				display: contents;
+			}
+
+			#portfolio .row.ml-projects .item.item-compact {
+				display: grid;
+				grid-row: span 3;
+				grid-template-rows: subgrid;
+				row-gap: 0;
+				height: auto;
+				margin-bottom: 0;
+			}
+
+				#portfolio .row.ml-projects .item.item-compact .item-tags {
+					-moz-align-content: flex-start;
+					-webkit-align-content: flex-start;
+					-ms-align-content: flex-start;
+					align-content: flex-start;
+				}
+
+				#portfolio .row.ml-projects .item.item-compact .item-links {
+					margin-top: 0;
+					-moz-align-self: end;
+					-webkit-align-self: end;
+					-ms-align-self: end;
+					align-self: end;
+				}
+
+	}

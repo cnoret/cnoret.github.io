@@ -41,7 +41,7 @@
 		'p5.title': 'Sentiment de la presse économique (NYT)',
 		'p5.alt': 'Sentiment de la presse économique (NYT)',
 		'p5.desc': 'Comment évolue le ton de l’actualité économique du New York Times&nbsp;? Un pipeline Airflow (PostgreSQL, stockage S3, MLflow) note chaque article avec DistilBERT et prévoit un indice de sentiment quotidien à 30&nbsp;jours, mis à jour chaque semaine par GitHub Actions. Les articles négatifs sont 4&nbsp;fois plus nombreux que les positifs.',
-		'p4.short': 'Réseau de neurones qui filtre les spams SMS&nbsp;: F1 de 0,96 évalué sans fuite de données, au niveau d’une référence TF-IDF.',
+		'p4.short': 'Réseau de neurones qui filtre les spams SMS&nbsp;: F1 de 0,96 évalué sans fuite de données, au niveau d’une référence <span class="nowrap">TF-IDF</span>.',
 		'p6.title': 'Next Chapter (recommandation de livres)',
 		'p6.short': 'Projet d’équipe repris en solo&nbsp;: recommandeur de livres Streamlit qui combine KNN sur le contenu et goûts communs des lecteurs, sur 42&nbsp;331 notes de 3&nbsp;217 livres.',
 		'ml.title': 'Autres projets',
