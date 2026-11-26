@@ -44,7 +44,7 @@
 		'p6.title': 'Next Chapter (recommandation de livres)',
 		'p6.short': 'Projet d’équipe repris en solo&nbsp;: recommandeur de livres Streamlit qui combine KNN sur le contenu et goûts communs des lecteurs, sur 42&nbsp;331 notes de 3&nbsp;217 livres.',
 		'ml.title': 'Autres projets',
-		'ml.intro': 'Des projets plus courts, surtout en machine learning, qui entretiennent mes compétences en dehors des postes que je vise.',
+		'ml.intro': 'Des projets plus courts, surtout en machine learning, qui complètent mon profil data.',
 
 		'p7.title': 'Pipeline de détection de fraude',
 		'p7.alt': 'Pipeline de détection de fraude',
