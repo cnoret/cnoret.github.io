@@ -17,12 +17,12 @@
 		<meta property="og:url" content="https://cnoret.github.io/" />
 		<meta property="og:title" content="Christophe Noret | Data Analyst · Analytics Engineer" />
 		<meta property="og:description" content="Les bons chiffres, au bon moment, pour les bonnes personnes. Data Analyst &amp; Analytics Engineer à Angers / Nantes : 4 projets avec démos en ligne." />
-		<meta property="og:image" content="https://cnoret.github.io/images/og-card.jpg?v=10" />
+		<meta property="og:image" content="https://cnoret.github.io/images/og-card.jpg?v=11" />
 		<meta property="og:image:width" content="1200" />
 		<meta property="og:image:height" content="630" />
 		<meta property="og:image:alt" content="Christophe Noret, Data Analyst et Analytics Engineer : « Les bons chiffres, au bon moment, pour les bonnes personnes. »" />
 		<meta name="twitter:card" content="summary_large_image" />
-		<meta name="twitter:image" content="https://cnoret.github.io/images/og-card.jpg?v=10" />
+		<meta name="twitter:image" content="https://cnoret.github.io/images/og-card.jpg?v=11" />
 		<link rel="canonical" href="https://cnoret.github.io/" />
 		<script type="application/ld+json">
 		{
@@ -127,7 +127,7 @@
 								</div>
 								<div class="col-12-mobile hero-visual-col">
 									<div class="hero-visual">
-										<img class="hero-quad" data-i18n-alt="hero.alt" src="images/hero-dashboards.webp?v=9" srcset="images/hero-dashboards-800.webp?v=6 800w, images/hero-dashboards-1200.webp?v=6 1200w, images/hero-dashboards.webp?v=9 1600w" sizes="(max-width: 960px) 92vw, (max-width: 1200px) calc(100vw - 310px), 33vw" fetchpriority="high" alt="Four project dashboards: store performance, rental delays, news sentiment and French energy demand" width="1600" height="900" />
+										<img class="hero-quad" data-i18n-alt="hero.alt" src="images/hero-dashboards.webp?v=10" srcset="images/hero-dashboards-800.webp?v=7 800w, images/hero-dashboards-1200.webp?v=7 1200w, images/hero-dashboards.webp?v=10 1600w" sizes="(max-width: 960px) 92vw, (max-width: 1200px) calc(100vw - 310px), 33vw" fetchpriority="high" alt="Four project dashboards: store performance, rental delays, fraud detection and news sentiment" width="1600" height="900" />
 									</div>
 								</div>
 							</div>
@@ -188,6 +188,27 @@
 								</div>
 								<div class="col-6 col-12-mobile">
 									<article class="item">
+										<a href="https://cnoret-fraud-monitor.streamlit.app/" class="image fit" target="_blank" rel="noopener noreferrer"><img data-i18n-alt="p7.alt" src="images/projects/fraud-monitor.webp?v=1" srcset="images/projects/fraud-monitor-600.webp?v=1 600w, images/projects/fraud-monitor-800.webp?v=1 800w, images/projects/fraud-monitor.webp?v=1 1200w" sizes="(max-width: 960px) 92vw, (max-width: 1200px) calc(100vw - 330px), 36vw" width="1200" height="675" loading="lazy" decoding="async" alt="Fraud Detection Pipeline" /></a>
+										<header>
+											<h3 data-i18n="p7.title">Fraud Detection Pipeline</h3>
+										</header>
+										<p class="item-desc" data-i18n="p7.desc">How many frauds can a model catch on payments it has never seen? An hourly pipeline (transactions API, model API, PostgreSQL) scores card payments and monitors them with SQL data-quality checks. On six months of unseen transactions: 80% of frauds caught, 85% of alerts real (F1 0.82).</p>
+										<p class="item-tags">
+											<span>Python</span>
+											<span>Airflow</span>
+											<span>PostgreSQL</span>
+											<span>FastAPI</span>
+											<span>GitHub Actions</span>
+											<span>Streamlit</span>
+										</p>
+										<p class="item-links">
+											<a href="https://github.com/cnoret/real-time-fraud-detection" target="_blank" rel="noopener">GitHub</a>
+											<a href="https://cnoret-fraud-monitor.streamlit.app/" target="_blank" rel="noopener noreferrer" data-i18n="link.demo">Demo</a>
+										</p>
+									</article>
+								</div>
+								<div class="col-6 col-12-mobile">
+									<article class="item">
 										<a href="https://nyt-business-sentiment.streamlit.app/" class="image fit" target="_blank" rel="noopener noreferrer"><img data-i18n-alt="p5.alt" src="images/projects/nyt-sentiment.webp?v=1" srcset="images/projects/nyt-sentiment-600.webp?v=1 600w, images/projects/nyt-sentiment-800.webp?v=1 800w, images/projects/nyt-sentiment.webp?v=1 1200w" sizes="(max-width: 960px) 92vw, (max-width: 1200px) calc(100vw - 330px), 36vw" width="1200" height="675" loading="lazy" decoding="async" alt="NYT Business Sentiment" /></a>
 										<header>
 											<h3 data-i18n="p5.title">NYT Business Sentiment</h3>
@@ -207,19 +228,24 @@
 										</p>
 									</article>
 								</div>
-								<div class="col-6 col-12-mobile">
-									<article class="item">
-										<a href="https://hexa-watt.streamlit.app/" class="image fit" target="_blank" rel="noopener noreferrer"><img data-i18n-alt="p3.alt" src="images/projects/hexa-watts.webp?v=3" srcset="images/projects/hexa-watts-600.webp?v=2 600w, images/projects/hexa-watts-800.webp?v=2 800w, images/projects/hexa-watts.webp?v=3 1200w" sizes="(max-width: 960px) 92vw, (max-width: 1200px) calc(100vw - 330px), 36vw" width="1200" height="675" loading="lazy" decoding="async" alt="French Energy Analysis (Hexa Watts)" /></a>
+							</div>
+
+							<header class="subsection">
+								<h3 data-i18n="ml.title">Other projects</h3>
+								<p data-i18n="ml.intro">Shorter projects, mostly machine learning, that keep my skills in practice outside the roles I am aiming for.</p>
+							</header>
+
+							<div class="row ml-projects">
+								<div class="col-4 col-12-narrow col-12-narrower col-12-mobile">
+									<article class="item item-compact">
 										<header>
 											<h3 data-i18n="p3.title">French Energy Analysis (Hexa Watts)</h3>
 										</header>
-										<p class="item-desc" data-i18n="p3.desc">Team project of three, later reworked solo: how does weather shape regional electricity demand? 4 open data sources (RTE, INSEE, Météo France, Eurostat) and a model that forecasts demand within 5.5% on 12 unseen months, vs 7.3% for a naive baseline.</p>
+										<p class="item-desc" data-i18n="p3.short">Team project, later reworked solo: regional electricity demand in France from 4 open data sources, with a model forecasting it within 5.5% on 12 unseen months.</p>
 										<p class="item-tags">
-											<span>Python</span>
 											<span>pandas</span>
 											<span>Plotly</span>
 											<span>scikit-learn</span>
-											<span>Streamlit</span>
 										</p>
 										<p class="item-links">
 											<a href="https://github.com/cnoret/hexa-watts" target="_blank" rel="noopener">GitHub</a>
@@ -227,15 +253,7 @@
 										</p>
 									</article>
 								</div>
-							</div>
-
-							<header class="subsection">
-								<h3 data-i18n="ml.title">Other projects · Machine learning</h3>
-								<p data-i18n="ml.intro">Outside the roles I am aiming for, these projects keep my machine learning skills in practice.</p>
-							</header>
-
-							<div class="row ml-projects">
-								<div class="col-6 col-12-mobile">
+								<div class="col-4 col-12-narrow col-12-narrower col-12-mobile">
 									<article class="item item-compact">
 										<header>
 											<h3 data-i18n="p4.title">SMS Spam Detection</h3>
@@ -248,11 +266,11 @@
 										</p>
 										<p class="item-links">
 											<a href="https://github.com/cnoret/sms-spam-detector" target="_blank" rel="noopener">GitHub</a>
-											<a href="https://sms-spam-detector-cnoret.streamlit.app/" target="_blank" rel="noopener noreferrer" data-i18n="link.demo">Demo</a>
+											<a href="https://cnoret-sms-spam-detector.hf.space/" target="_blank" rel="noopener noreferrer" data-i18n="link.demo">Demo</a>
 										</p>
 									</article>
 								</div>
-								<div class="col-6 col-12-mobile">
+								<div class="col-4 col-12-narrow col-12-narrower col-12-mobile">
 									<article class="item item-compact">
 										<header>
 											<h3 data-i18n="p6.title">Next Chapter (book recommender)</h3>
@@ -359,7 +377,7 @@
 			</div>
 
 		<!-- Scripts -->
-			<script src="assets/js/site.js?v=22"></script>
+			<script src="assets/js/site.js?v=23"></script>
 			<script src="assets/js/jquery.min.js"></script>
 			<script src="assets/js/jquery.scrolly.min.js"></script>
 			<script src="assets/js/jquery.scrollex.min.js"></script>
