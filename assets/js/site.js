@@ -26,10 +26,10 @@
 		'link.demo': 'Démo',
 
 		'p1.title': 'Revue de performance de 45 magasins (Walmart)',
-		'p1.desc': 'Un directeur régional doit fixer ses priorités&nbsp;: quels magasins sous-performent, quels rayons soutenir, comment préparer les fêtes&nbsp;? 5&nbsp;recommandations chiffrées, dont 7&nbsp;magasins à auditer pour un potentiel de 139&nbsp;M$ par an. Chaque résultat est recalculé en SQL (DuckDB) et vérifié en CI.',
+		'p1.desc': '<p class="item-question">Quels magasins et quels rayons un directeur régional doit-il prioriser l’an prochain&nbsp;?</p><ul class="item-points"><li><strong>7&nbsp;magasins à auditer</strong>, pour un potentiel de <strong>139&nbsp;M$ par an</strong></li><li>5&nbsp;recommandations chiffrées sur 45&nbsp;magasins</li><li>Chaque chiffre recalculé en SQL (DuckDB) et vérifié en CI</li></ul>',
 		'p1.alt': 'Revue de performance de 45 magasins (Walmart)',
 		'p2.title': 'Délais et tarification de location (Getaround)',
-		'p2.desc': 'Quel délai imposer entre deux locations&nbsp;? Sur 21&nbsp;310 locations, 60&nbsp;minutes éviteraient 70&nbsp;% des conflits de restitution en ne bloquant que 2&nbsp;% des locations. Plus un modèle de prix précis à 10,7&nbsp;€ près, deux fois moins d’erreur qu’une référence au prix médian.',
+		'p2.desc': '<p class="item-question">Quel délai imposer entre deux locations&nbsp;?</p><ul class="item-points"><li>60&nbsp;minutes évitent <strong>70&nbsp;% des conflits de restitution</strong></li><li>en ne bloquant que <strong>2&nbsp;% des locations</strong> (21&nbsp;310 analysées)</li><li>Modèle de prix précis à <strong>10,7&nbsp;€</strong> près, deux fois mieux qu’une référence médiane</li></ul>',
 		'p2.alt': 'Délais et tarification de location (Getaround)',
 		'p3.title': 'Analyse énergétique en France (Hexa Watts)',
 		'p3.desc': 'Projet d’équipe à trois, repris ensuite en solo&nbsp;: comment la météo pèse-t-elle sur la consommation électrique des régions&nbsp;? 4&nbsp;sources ouvertes croisées (RTE, INSEE, Météo France, Eurostat) et un modèle qui prévoit la demande à 5,5&nbsp;% près sur 12&nbsp;mois jamais vus, contre 7,3&nbsp;% pour une référence naïve.',
@@ -40,7 +40,7 @@
 
 		'p5.title': 'Sentiment de la presse économique (NYT)',
 		'p5.alt': 'Sentiment de la presse économique (NYT)',
-		'p5.desc': 'Comment évolue le ton de l’actualité économique du New York Times&nbsp;? Un pipeline Airflow (PostgreSQL, stockage S3, MLflow) note chaque article avec DistilBERT et prévoit un indice de sentiment quotidien à 30&nbsp;jours, mis à jour chaque semaine par GitHub Actions. Les articles négatifs sont 4&nbsp;fois plus nombreux que les positifs.',
+		'p5.desc': '<p class="item-question">Comment évolue le ton de l’actualité économique du New York Times&nbsp;?</p><ul class="item-points"><li>Articles négatifs <strong>4&nbsp;fois plus nombreux</strong> que les positifs</li><li>Indice de sentiment quotidien (DistilBERT) prévu à <strong>30&nbsp;jours</strong></li><li>Pipeline Airflow (PostgreSQL, S3, MLflow), mis à jour chaque semaine par GitHub Actions</li></ul>',
 		'p4.short': 'Réseau de neurones qui filtre les spams SMS&nbsp;: F1 de 0,96 évalué sans fuite de données, au niveau d’une référence <span class="nowrap">TF-IDF</span>.',
 		'p6.title': 'Next Chapter (recommandation de livres)',
 		'p6.short': 'Projet d’équipe repris en solo&nbsp;: recommandeur de livres Streamlit qui combine KNN sur le contenu et goûts communs des lecteurs, sur 42&nbsp;331 notes de 3&nbsp;217 livres.',
@@ -49,7 +49,7 @@
 
 		'p7.title': 'Pipeline de détection de fraude',
 		'p7.alt': 'Pipeline de détection de fraude',
-		'p7.desc': 'Combien de fraudes un modèle peut-il repérer sur des paiements jamais vus&nbsp;? Un pipeline horaire (API de transactions, API du modèle, PostgreSQL) note chaque paiement par carte et le supervise avec des contrôles de qualité en SQL. Sur 6&nbsp;mois de transactions inédites&nbsp;: 80&nbsp;% des fraudes détectées, 85&nbsp;% des alertes justes (F1&nbsp;0,82).',
+		'p7.desc': '<p class="item-question">Combien de fraudes un modèle peut-il repérer sur des paiements jamais vus&nbsp;?</p><ul class="item-points"><li><strong>80&nbsp;% des fraudes détectées</strong>, <strong>85&nbsp;% des alertes justes</strong> (F1&nbsp;0,82) sur 6&nbsp;mois inédits</li><li>Pipeline horaire&nbsp;: API de transactions → API du modèle → PostgreSQL</li><li>Qualité des données supervisée par des contrôles SQL</li></ul>',
 		'p3.short': 'Projet d’équipe repris en solo&nbsp;: la consommation électrique régionale en France à partir de 4&nbsp;sources ouvertes, avec un modèle qui la prévoit à 5,5&nbsp;% près sur 12&nbsp;mois jamais vus.',
 		'about.title': 'À propos',
 		'about.p1': 'Après 8 ans en retail à suivre les ventes et les KPI, j’ai choisi la data.',

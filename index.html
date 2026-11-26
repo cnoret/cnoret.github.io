@@ -64,7 +64,7 @@
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,300italic,400,600&amp;display=swap" />
 		<link rel="stylesheet" href="assets/css/fontawesome-subset.min.css?v=1" />
-		<link rel="stylesheet" href="assets/css/main.css?v=15" />
+		<link rel="stylesheet" href="assets/css/main.css?v=16" />
 	</head>
 	<body class="is-preload">
 
@@ -152,7 +152,7 @@
 										<header>
 											<h3 data-i18n="p1.title">Store Performance Review (Walmart)</h3>
 										</header>
-										<p class="item-desc" data-i18n="p1.desc">A regional manager must set priorities: which stores underperform, which departments to back, how to plan the holiday peak? 5 quantified recommendations, including 7 stores to audit worth up to $139M a year. Each result is recomputed in SQL (DuckDB) and cross-checked in CI.</p>
+										<div class="item-desc" data-i18n="p1.desc"><p class="item-question">Which stores and departments should a regional manager prioritise next year?</p><ul class="item-points"><li><strong>7 stores to audit</strong>, worth up to <strong>$139M a year</strong></li><li>5 quantified recommendations across 45 stores</li><li>Every figure recomputed in SQL (DuckDB) and checked in CI</li></ul></div>
 										<p class="item-tags">
 											<span>Python</span>
 											<span>SQL</span>
@@ -173,7 +173,7 @@
 										<header>
 											<h3 data-i18n="p2.title">Rental Delays &amp; Pricing (Getaround)</h3>
 										</header>
-										<p class="item-desc" data-i18n="p2.desc">What minimum gap should separate two rentals? On 21,310 rentals, 60 minutes would prevent 70% of late-return conflicts while blocking only 2% of rentals. Plus a pricing model within €10.7 on average, half the error of a median-price baseline.</p>
+										<div class="item-desc" data-i18n="p2.desc"><p class="item-question">What minimum gap should separate two rentals?</p><ul class="item-points"><li>60 minutes prevent <strong>70% of <span class="nowrap">late-return</span> conflicts</strong></li><li>while blocking only <strong>2% of rentals</strong> (21,310 analysed)</li><li>Pricing model within <strong>€10.7</strong>, half the error of a median baseline</li></ul></div>
 										<p class="item-tags">
 											<span>Python</span>
 											<span>scikit-learn</span>
@@ -193,7 +193,7 @@
 										<header>
 											<h3 data-i18n="p7.title">Fraud Detection Pipeline</h3>
 										</header>
-										<p class="item-desc" data-i18n="p7.desc">How many frauds can a model catch on payments it has never seen? An hourly pipeline (transactions API, model API, PostgreSQL) scores card payments and monitors them with SQL data-quality checks. On six months of unseen transactions: 80% of frauds caught, 85% of alerts real (F1 0.82).</p>
+										<div class="item-desc" data-i18n="p7.desc"><p class="item-question">How many frauds can a model catch on payments it has never seen?</p><ul class="item-points"><li><strong>80% of frauds caught</strong>, <strong>85% of alerts real</strong> (F1&nbsp;0.82) over 6 unseen months</li><li>Hourly pipeline: transactions API → model API → PostgreSQL</li><li>Data quality monitored with SQL checks</li></ul></div>
 										<p class="item-tags">
 											<span>Python</span>
 											<span>Airflow</span>
@@ -214,7 +214,7 @@
 										<header>
 											<h3 data-i18n="p5.title">NYT Business Sentiment</h3>
 										</header>
-										<p class="item-desc" data-i18n="p5.desc">How does the tone of New York Times business news evolve? An Airflow pipeline (PostgreSQL, S3 storage, MLflow) scores every article with DistilBERT and forecasts a daily sentiment index 30 days ahead, refreshed weekly by GitHub Actions. Negative articles outnumber positive ones 4 to 1.</p>
+										<div class="item-desc" data-i18n="p5.desc"><p class="item-question">How does the tone of New York Times business news evolve?</p><ul class="item-points"><li>Negative articles outnumber positive ones <strong>4&nbsp;to&nbsp;1</strong></li><li>Daily sentiment index (DistilBERT) forecast <strong>30&nbsp;days ahead</strong></li><li>Airflow pipeline (PostgreSQL, S3, MLflow), refreshed weekly by GitHub Actions</li></ul></div>
 										<p class="item-tags">
 											<span>Python</span>
 											<span>Airflow</span>
@@ -387,7 +387,7 @@
 			</div>
 
 		<!-- Scripts -->
-			<script src="assets/js/site.js?v=26"></script>
+			<script src="assets/js/site.js?v=27"></script>
 			<script src="assets/js/jquery.min.js"></script>
 			<script src="assets/js/jquery.scrolly.min.js"></script>
 			<script src="assets/js/jquery.scrollex.min.js"></script>

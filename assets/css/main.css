@@ -3856,3 +3856,67 @@ input, select, textarea {
 				}
 
 	}
+
+/* Main project cards: a question, then three key points */
+
+	#portfolio .item .item-desc .item-question {
+		margin: 0 0 0.6em 0;
+		color: #333;
+		font-weight: 400;
+		line-height: 1.45em;
+	}
+
+	#portfolio .item .item-desc .item-points {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+
+		#portfolio .item .item-desc .item-points li {
+			position: relative;
+			margin: 0 0 0.35em 0;
+			padding: 0 0 0 1em;
+			line-height: 1.45em;
+		}
+
+			#portfolio .item .item-desc .item-points li:before {
+				content: '';
+				position: absolute;
+				left: 0.1em;
+				top: 0.6em;
+				width: 0.35em;
+				height: 0.35em;
+				border-radius: 50%;
+				background: #008B9E;
+			}
+
+		#portfolio .item .item-desc strong {
+			color: #0B1F2A;
+			font-weight: 600;
+		}
+
+	html[data-theme="dark"] #portfolio .item .item-desc .item-question {
+		color: #dfe6e9;
+	}
+
+	html[data-theme="dark"] #portfolio .item .item-desc strong {
+		color: #f2f6f7;
+	}
+
+	html[data-theme="dark"] #portfolio .item .item-desc .item-points li:before {
+		background: #3cc3d2;
+	}
+
+	/* Light theme: card title above the question in the hierarchy */
+
+	#portfolio .item header h3 {
+		color: #1f2b30;
+	}
+
+	#portfolio .item .item-desc .item-question {
+		color: #4a5357;
+	}
+
+	#portfolio .item:not(.item-compact) header h3 {
+		font-size: 1.15em;
+	}
