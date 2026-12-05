@@ -32,11 +32,7 @@
 		'p2.desc': '<p class="item-question">Quel délai imposer entre deux locations&nbsp;?</p><ul class="item-points"><li>60&nbsp;minutes évitent <strong>70&nbsp;% des conflits de restitution</strong></li><li>en ne bloquant que <strong>2&nbsp;% des locations</strong> (21&nbsp;310 analysées)</li><li>Modèle de prix précis à <strong>10,7&nbsp;€</strong> près, deux fois mieux qu’une référence médiane</li></ul>',
 		'p2.alt': 'Délais et tarification de location (Getaround)',
 		'p3.title': 'Analyse énergétique en France (Hexa Watts)',
-		'p3.desc': 'Projet d’équipe à trois, repris ensuite en solo&nbsp;: comment la météo pèse-t-elle sur la consommation électrique des régions&nbsp;? 4&nbsp;sources ouvertes croisées (RTE, INSEE, Météo France, Eurostat) et un modèle qui prévoit la demande à 5,5&nbsp;% près sur 12&nbsp;mois jamais vus, contre 7,3&nbsp;% pour une référence naïve.',
-		'p3.alt': 'Analyse énergétique en France (Hexa Watts)',
 		'p4.title': 'Détection de spam SMS',
-		'p4.desc': 'Peut-on filtrer les spams sans bloquer de vrais SMS&nbsp;? Évalué sans fuite de données, un réseau de neurones mots + caractères atteint un F1 de 0,96 avec 1&nbsp;seul SMS légitime bloqué sur 1&nbsp;032, au niveau d’une référence TF-IDF.',
-		'p4.alt': 'Détection de spam SMS',
 
 		'p5.title': 'Sentiment de la presse économique (NYT)',
 		'p5.alt': 'Sentiment de la presse économique (NYT)',
