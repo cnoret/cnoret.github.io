@@ -13,7 +13,7 @@ const demos = [
 	'https://sms-spam-detector-cnoret.streamlit.app/'
 ];
 
-const WAKE_TIMEOUT = 5 * 60 * 1000;
+const WAKE_TIMEOUT = 10 * 60 * 1000;
 
 async function check(browser, url) {
 	const page = await browser.newPage();
