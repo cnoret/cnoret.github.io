@@ -83,8 +83,8 @@ input, select, textarea {
 	body {
 		background: #fff;
 		font-family: 'Source Sans Pro', sans-serif;
-		font-size: 20pt;
-		font-weight: 300;
+		font-size: 17pt;
+		font-weight: 400;
 		line-height: 1.75em;
 		color: #888;
 	}
@@ -102,14 +102,14 @@ input, select, textarea {
 
 	input, textarea, select {
 		font-family: 'Source Sans Pro', sans-serif;
-		font-size: 20pt;
-		font-weight: 300;
+		font-size: 17pt;
+		font-weight: 400;
 		line-height: 1.75em;
 		color: #888;
 	}
 
 	h1, h2, h3, h4, h5, h6 {
-		font-weight: 300;
+		font-weight: 400;
 		color: #666;
 		line-height: 1.5em;
 	}
@@ -153,7 +153,7 @@ input, select, textarea {
 	}
 
 	strong, b {
-		font-weight: 300;
+		font-weight: 600;
 		color: #666;
 	}
 
@@ -1951,7 +1951,7 @@ input, select, textarea {
 		border-radius: 6px;
 		color: #fff !important;
 		text-decoration: none;
-		padding: 0.75em 2.5em 0.75em 2.5em;
+		padding: 0.55em 1.75em 0.55em 1.75em;
 		background-color: #008B9E;
 		border: 0;
 		cursor: pointer;
@@ -2243,7 +2243,7 @@ input, select, textarea {
 				#about .fact-card .fact-label {
 					display: block;
 					color: #666;
-					font-weight: 300;
+					font-weight: 400;
 					font-size: 0.8em;
 					line-height: 1.4;
 					margin-top: 0.25em;
@@ -2682,7 +2682,7 @@ input, select, textarea {
 
 					#top .hero-copy p {
 						color: #444;
-						font-size: 1.15em;
+						font-size: 1.05em;
 						margin: 0 0 1.5em 0;
 						line-height: 1.7em;
 					}
@@ -2809,7 +2809,7 @@ input, select, textarea {
 		/* Basic */
 
 			body, input, textarea, select {
-				font-size: 18.5pt;
+				font-size: 15.5pt;
 			}
 
 		/* Header */
@@ -2855,7 +2855,7 @@ input, select, textarea {
 		/* Basic */
 
 			body, input, textarea, select {
-				font-size: 17pt;
+				font-size: 14.5pt;
 			}
 
 			.container {
@@ -3122,7 +3122,7 @@ input, select, textarea {
 			h2 {
 				font-size: 1.5em;
 				letter-spacing: 0;
-				font-weight: 300;
+				font-weight: 400;
 			}
 
 			.container {
@@ -3417,21 +3417,17 @@ input, select, textarea {
 		white-space: nowrap;
 	}
 
-/* Hero: single image split into four dashboards */
+/* Hero: single dashboard screenshot, with an edge that holds on both themes */
 
-	#top .hero-visual img.hero-quad {
-		border-radius: 0;
-		box-shadow: none;
-		filter: drop-shadow(0 0.6em 1.1em rgba(11, 31, 42, 0.16)) drop-shadow(0 0.15em 0.3em rgba(11, 31, 42, 0.08));
+	#top .hero-visual img.hero-shot {
+		border-radius: 0.6em;
+		box-shadow: 0 0 0 1px rgba(11, 31, 42, 0.1), 0 1.25em 2.5em rgba(11, 31, 42, 0.22);
 	}
 
-	html[data-theme="dark"] #top .hero-visual img.hero-quad {
-		filter: brightness(0.85) drop-shadow(0 0.6em 1.1em rgba(0, 0, 0, 0.5));
+	html[data-theme="dark"] #top .hero-visual img.hero-shot {
+		filter: none;
+		box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12), 0 1.25em 2.5em rgba(0, 0, 0, 0.5);
 	}
-
-		html[data-theme="dark"] #top .hero-visual img.hero-quad:hover {
-			filter: drop-shadow(0 0.6em 1.1em rgba(0, 0, 0, 0.5));
-		}
 
 /* Light theme contrast (WCAG AA) */
 
@@ -3961,4 +3957,19 @@ input, select, textarea {
 					align-self: end;
 				}
 
+	}
+
+/* Avoid single words left alone on the last line */
+
+	#main p,
+	#main li {
+		text-wrap: pretty;
+	}
+
+	#portfolio > .container > p,
+	#portfolio .subsection p,
+	#portfolio .item header h3,
+	#about .fact-card .fact-label,
+	#contact .contact-lead {
+		text-wrap: balance;
 	}
