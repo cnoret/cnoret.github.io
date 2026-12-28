@@ -19,7 +19,7 @@
 		'hero.text': 'Pendant 8 ans, j’ai utilisé les données pour décider sur le terrain. Aujourd’hui, je construis toute la chaîne, des pipelines aux tableaux de bord.',
 		'hero.location': 'Angers / Nantes · télétravail possible',
 		'hero.cta': 'Me contacter',
-		'hero.alt': 'Quatre tableaux de bord de projets\u00a0: performance des magasins, délais de location, détection de fraude et sentiment de la presse',
+		'hero.alt': 'Tableau de bord de suivi des fraudes\u00a0: état du pipeline, transactions par heure avec alertes, derniers paiements',
 
 		'portfolio.intro': 'Quatre projets, chacun mené du nettoyage des données jusqu’à une application en ligne que vous pouvez tester.',
 		'portfolio.demoNote': 'Les démos tournent sur un hébergement gratuit\u00a0: l’une d’elles peut mettre jusqu’à une minute à se réveiller.',
